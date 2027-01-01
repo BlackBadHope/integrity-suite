@@ -1,3 +1,28 @@
+# Moved to `BlackBadHope/integrity-harness` (`v2.0.0`)
+
+> **This repository has been archived and consolidated into the unified public monorepo:**
+> **[https://github.com/BlackBadHope/integrity-harness](https://github.com/BlackBadHope/integrity-harness)**
+
+All 12 pure-Python, zero-dependency Integrity packages (`integrity-suite`, `integrity-harness` / `waveproof`, `integrity-monorepo`, `pantheon-router`, `xyz-matrix`, `open-mcp-bucket`, `zml1`, `agent-killswitch`, `agent-token-forensics`, `evidence-gate`, `agent-governance-suite`, `swarm-consensus-kit`, and `uroboros-audit-kit`) now ship together as one Apache-2.0 package:
+
+```bash
+pip install integrity-harness==2.0.0
+integrity demo
+```
+
+Or from source:
+
+```bash
+git clone https://github.com/BlackBadHope/integrity-harness.git
+cd integrity-harness
+pip install --no-build-isolation --no-deps .
+integrity demo
+```
+
+This repository remains **public and archived** so existing links, discussions, and citations continue to resolve cleanly with HTTP 200.
+
+---
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-dark.svg">
